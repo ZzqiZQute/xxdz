@@ -641,7 +641,7 @@ if (infile) {
                     }
                     if (readLen >= L) {
                         this.destroy()
-                        break
+                        return callback()
                     } else {
                         temp = []
                     }
